@@ -3,7 +3,7 @@ name: Runner CD
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 0 * * 0' # Every Sunday at midnight UTC
+    - cron: '0 0 * * *' # Daily at midnight UTC
 
 jobs:
   merge-upstream:
